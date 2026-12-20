@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "osaka",
+  "version": "${version}",
+  "name": "Osaka",
+  "description": "Sata andagi!",
+  "authors": [
+    "hzokbe"
+  ],
+  "contact": {
+    "sources": "https://github.com/hzokbe/osaka"
+  },
+  "license": "MIT",
+  "icon": "assets/osaka/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.hzokbe.Osaka"
+    ],
+    "client": [
+      "com.hzokbe.client.OsakaClient"
+    ],
+    "fabric-datagen": [
+      "com.hzokbe.client.OsakaDataGenerator"
+    ]
+  },
+  "mixins": [
+    "osaka.mixins.json",
+    {
+      "config": "osaka.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
